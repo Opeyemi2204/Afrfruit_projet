@@ -290,8 +290,7 @@ body{
         ),
         url(juice_images/bgsmall.PNG);
     }
-}
-.hero-title {
+    .hero-title {
     font-size: 2rem;
 }
 .about-content {
@@ -303,5 +302,7 @@ body{
 .section-title {
     font-size: 1.8rem;
 }
+}
+
 
  
